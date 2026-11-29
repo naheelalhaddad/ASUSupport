@@ -144,11 +144,19 @@ Door sheets often have glare, crooked angles, or handwritten notes. Attaching th
 ```text
 ASUSupport/
 ├── index.html                  # Main website page & photo upload button
-├── search.js                   # Loads live professors.json from GitHub Raw & handles search
 ├── approve.html                # Admin review page (duplicate check, editable form, live diff)
+├── community.html              # Student community & resources page
+├── email.html                  # University email benefits page
+├── plans.html                  # IT faculty study plans page
+├── registration.html           # Course registration guide page
+├── search.js                   # Loads live professors.json from GitHub Raw & handles search
+├── i18n.js                     # Arabic/English translation switching
+├── style.css                   # Main site styling
 ├── professors.json             # Professor directory data (names, offices, emails, hours)
+├── package.json                # Node.js dependencies (Resend, etc.)
+├── package-lock.json           # Locked dependency versions for Netlify builds
 ├── netlify.toml                # Netlify functions configuration
-├── .gitignore                  # Keeps .env and node_modules out of Git
+├── .gitignore                  # Keeps .env, node_modules, and .vscode out of Git
 └── netlify/
     └── functions/
         ├── extract.js          # Gemini image extraction, readability check, & Resend email
